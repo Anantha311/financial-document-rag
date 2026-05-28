@@ -1,0 +1,24 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# React
+node_modules/
+dist/
+
+# Environment variables
+.env
+
+# Database/cache
+*.db
+
+# OS files
+.DS_Store
+
+rag-from-scratch/
+data_annual_reports/
+storage/
+rough/
+storing/
+vectorstore/
